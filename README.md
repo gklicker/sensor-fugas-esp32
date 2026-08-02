@@ -43,3 +43,9 @@ Prototipo IoT basado en **ESP32-C3 SuperMini** que detecta fugas de agua y enví
 ## Materia
 
 Integración Tecnológica — Segundo Parcial
+
+## Documentación
+
+- `INFORME.pdf` / `INFORME.docx` — informe completo del proyecto
+- `leak_detect.h` — detector dinámico de fugas (línea base por mediana, umbrales de subida/liberación)
+- `media/` — esquema de conexiones, diagrama de flujo, fotos del prototipo, capturas de Home Assistant y Telegram, video demostrativo
